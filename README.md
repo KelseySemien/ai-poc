@@ -10,7 +10,6 @@ Built as a demonstration piece for the Associate AI Developer role at St. Onge C
 
 > **Note:** The backend runs on Render's free tier, which sleeps after 15 minutes of inactivity. The first request after a period of dormancy can take up to a minute to wake. This is expected behavior for free-tier hosting and does not mean the application is broken.
 
-<!-- Add a screenshot or short GIF of the chat interface here, e.g. ![Chat interface](docs/screenshot.png) -->
 
 ## Tech Stack
 
@@ -38,7 +37,7 @@ Built as a demonstration piece for the Associate AI Developer role at St. Onge C
 │   └── package.json
 ├── backend/           # Django project
 │   ├── manage.py
-│   ├── <project>/     # Django project settings
+│   ├── backend/       # Django project settings
 │   └── api/           # App containing the view that calls OpenAI
 └── .gitignore         # Excludes env files, venvs, node_modules, .pyc, local SQLite DB
 ```
@@ -85,7 +84,6 @@ With both servers running, open http://localhost:5173 in a browser. Any message 
 | Render (injected automatically) | Render hostname, added to Django's allowed hosts |
 | Frontend (Vercel / local) | Backend URL, so switching between local and production is a configuration change rather than a code change |
 
-> Add a `.env.example` listing the variable names (without values) so setup doesn't require guesswork.
 
 ## API
 
